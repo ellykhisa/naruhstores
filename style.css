@@ -1,0 +1,276 @@
+/* Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* ID Selector for Main Header (Q1e) */
+#main-header {
+  background-color: #1b4332;
+  color: #ffffff;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo h1 {
+  font-size: 1.6rem;
+  letter-spacing: 0.5px;
+}
+
+#menuToggleBtn {
+  background-color: #2d6a4f;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#navMenu {
+  display: block;
+}
+
+#navMenu.hidden {
+  display: none;
+}
+
+#navMenu ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+#navMenu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#navMenu a:hover {
+  text-decoration: underline;
+}
+
+/* Hero Banner */
+.hero {
+  background-color: #2d6a4f;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1b4332;
+}
+
+/* Product Catalogue Grid - 3 Columns on Large Screens*/
+.product-catalogue {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  justify-items: center;
+}
+
+/* Product Card Styling*/
+.product-card {
+  width: 250px;
+  border: 1px solid #cccccc;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+}
+
+.product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.product-card .desc {
+  font-size: 0.9rem;
+  color: #555555;
+  margin-bottom: 10px;
+}
+
+.product-card .price {
+  font-weight: bold;
+  color: #1b4332;
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+}
+
+.select-btn {
+  background-color: #40916c;
+  color: #ffffff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.select-btn:hover {
+  background-color: #2d6a4f;
+}
+
+/* Calculator Section */
+.calculator-section {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 25px;
+  margin-top: 40px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.calculator-section p {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #1b4332;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #2d6a4f;
+}
+
+.btn-secondary {
+  background-color: #e9ecef;
+  color: #333333;
+  border: 1px solid #cccccc;
+}
+
+.btn-secondary:hover {
+  background-color: #dde2e6;
+}
+
+.result-box {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #d8f3dc;
+  color: #1b4332;
+  font-weight: bold;
+  font-size: 1.15rem;
+  text-align: center;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  background-color: #1b4332;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* Media Queries for Responsive Catalogue*/
+/* Medium Screens: Below 768px -> 2 Columns */
+@media (max-width: 767px) {
+  .product-catalogue {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #navMenu {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  #navMenu ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* Small Screens: Below 480px -> 1 Column */
+@media (max-width: 479px) {
+  .product-catalogue {
+    grid-template-columns: 1fr;
+  }
+}
